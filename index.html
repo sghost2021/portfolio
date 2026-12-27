@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sergio Guillen</title>
+<meta name="description" content="Websites, apps and AI tools built by Sergio Guillen, web developer.">
+<meta property="og:title" content="Sergio Guillen, web developer">
+<meta property="og:description" content="Websites, apps and AI tools I've built.">
+<meta property="og:url" content="https://sghost2021.github.io/portfolio/">
+<meta property="og:image" content="https://sghost2021.github.io/portfolio/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2f4bff">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232f4bff'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'>SG</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="stage" aria-label="Project showcase">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <header><p>Web developer</p><a href="#work">All projects</a><a class="btn" href="https://github.com/sghost2021">GitHub</a></header>
+  <h1><span>Sergio</span> <span>Guillen</span></h1>
+  <canvas id="ring" aria-hidden="true"></canvas>
+  <img id="flat" alt="" hidden>
+  <div id="dock">
+    <div id="info"><h2></h2><p></p><a target="_blank" rel="noopener"></a></div>
+    <form id="find">
+      <label for="q">What do you need built?</label>
+      <div class="field"><input id="q" autocomplete="off" placeholder="Try: restaurant"><button>Show me</button></div>
+      <div id="chips"></div>
+      <p id="say" role="status"></p>
+    </form>
+    <div id="nav">
+      <button id="prev" aria-label="Previous project"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button id="play" aria-label="Pause rotation"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
+      <button id="next" aria-label="Next project"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+</section>
+<main id="work"><h2>All projects</h2><ul id="grid"></ul></main>
+<footer><p>Sergio Guillen</p><a class="btn" href="https://github.com/sghost2021">GitHub</a></footer>
+<script src="projects.js"></script>
+<script src="three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
