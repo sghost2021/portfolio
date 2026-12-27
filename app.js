@@ -6,7 +6,7 @@ const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255);
 const mod = i => ((i % N) + N) % N;
 
 // All projects grid
-const shape = ['w6', 'w6', '', '', '', 'w6', 'w6', '', '', ''];
+const shape = ['w6', 'w6', '', '', '', '', '', '', '', '', ''];
 const order = [PROJECTS[1], ...PROJECTS.filter((_, i) => i !== 1)];
 order.forEach((p, k) => {
   const li = document.createElement('li'), t = document.createElement(p.url ? 'a' : 'div');

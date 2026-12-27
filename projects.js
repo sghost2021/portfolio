@@ -11,5 +11,6 @@ const PROJECTS = [
   { img: 'barber', name: 'Phoenix Barber School', text: 'Website for a barber school in Texarkana.', url: 'https://phoenixbarberschooltexarkana.com', link: 'Visit site', bg: '#1c1f9c', glow: '#c81f35', ink: '#ffffff', find: 'school barber website local business education' },
   { img: 'academy', name: 'NurseSergio Nursing Academy', text: 'Study platform with practice questions and timed exams.', bg: '#0c6b66', glow: '#12a08f', ink: '#ffffff', find: 'membership subscription learning education course exams students platform' },
   { img: 'drywall', name: 'Insulation & Drywall', text: 'Website for a construction company in Texarkana.', bg: '#f59a1b', glow: '#ffcf6b', ink: '#1d1503', find: 'construction contractor website local business company quote' },
+  { img: 'nurse', name: 'Travel Nurse Offer Check', text: 'Shows nurses what a travel contract really pays.', url: 'https://sghost2021.github.io/travel-nurse-offer-check/', link: 'Try it', bg: '#0a2540', glow: '#c2416b', ink: '#ffffff', find: 'calculator nurse travel nursing salary pay tax offer compare finance health' },
 ];
 const IDEAS = ['AI tool', 'Mobile app', 'Restaurant', 'Online store', 'Booking'];
