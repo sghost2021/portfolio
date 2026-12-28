@@ -20,7 +20,7 @@
 <body>
 <section id="stage" aria-label="Project showcase">
   <canvas id="sky" aria-hidden="true"></canvas>
-  <header><p>Web developer</p><a href="#work">All projects</a><a class="btn" href="https://github.com/sghost2021">GitHub</a></header>
+  <header><p>Web developer</p><a href="#work">All projects</a><a class="gh" href="https://github.com/sghost2021">GitHub</a><a class="btn" href="#contact">Contact me</a></header>
   <h1><span>Sergio</span> <span>Guillen</span></h1>
   <canvas id="ring" aria-hidden="true"></canvas>
   <img id="flat" alt="" hidden>
@@ -40,6 +40,22 @@
   </div>
 </section>
 <main id="work"><h2>All projects</h2><ul id="grid"></ul></main>
+<section id="contact" aria-labelledby="contact-title">
+  <div class="panel">
+    <div><h2 id="contact-title">Contact me</h2><p>Have a project or a job in mind? Send me a message.</p></div>
+    <form id="contact-form">
+      <input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="two">
+        <div><label for="c-name">Name</label><input id="c-name" name="Name" autocomplete="name" required></div>
+        <div><label for="c-phone">Phone (optional)</label><input id="c-phone" name="Phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required>
+      <label for="c-msg">Message</label><textarea id="c-msg" name="Message" rows="5" required></textarea>
+      <button class="btn">Send message</button>
+      <p id="sent" role="status"></p>
+    </form>
+  </div>
+</section>
 <footer><p>Sergio Guillen</p><a class="btn" href="https://github.com/sghost2021">GitHub</a></footer>
 <script src="projects.js"></script>
 <script src="three.min.js"></script>

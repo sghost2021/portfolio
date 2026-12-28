@@ -1,3 +1,5 @@
+// Messages from the Contact me box are sent here (through formsubmit.co)
+const CONTACT_TO = 'sgmultimediagroup@gmail.com';
 // Edit your projects here. bg, glow and ink are the colours that flood the screen.
 const PROJECTS = [
   { img: 'skill', name: 'Mobile App Designer Specialist', text: 'AI skill that designs and builds native iPhone apps.', bg: '#2f4bff', glow: '#7f9bff', ink: '#ffffff', find: 'ai artificial intelligence agent claude chatgpt codex skill design ios iphone' },
