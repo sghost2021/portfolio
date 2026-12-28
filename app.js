@@ -6,11 +6,10 @@ const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255);
 const mod = i => ((i % N) + N) % N;
 
 // All projects grid
-const shape = ['w6', 'w6', '', '', '', '', '', '', '', '', ''];
 const order = [PROJECTS[1], ...PROJECTS.filter((_, i) => i !== 1)];
 order.forEach((p, k) => {
   const li = document.createElement('li'), t = document.createElement(p.url ? 'a' : 'div');
-  li.className = k ? shape[k - 1] : 'w12'; t.className = 'tile';
+  li.className = k === 0 ? 'w12' : k <= 2 ? 'w6' : ''; t.className = 'tile';
   t.style.setProperty('--b', p.bg); t.style.setProperty('--i', p.ink);
   if (p.url) { t.href = p.url; t.target = '_blank'; t.rel = 'noopener'; }
   const add = (tag, text) => { const e = document.createElement(tag); e.textContent = text; t.append(e); };
