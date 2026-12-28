@@ -2,7 +2,7 @@
 const CONTACT_KEY = 'de8a4e2c-0254-41d9-a5c0-53edd99f35a5';
 // Edit your projects here. bg, glow and ink are the colours that flood the screen.
 const PROJECTS = [
-  { img: 'skill', name: 'Mobile App Designer Specialist', text: 'AI skill that designs and builds native iPhone apps.', bg: '#2f4bff', glow: '#7f9bff', ink: '#ffffff', find: 'ai artificial intelligence agent claude chatgpt codex skill design ios iphone' },
+  { img: 'ios-mobile-app-designer-specialist', name: 'iOS Mobile App Designer Specialist', text: 'A coordinated AI skill that connects product research, distinctive app design, SwiftUI development and quality review for native iPhone and iPad apps.', tag: 'Coordinated iOS design & development', url: 'projects/ios-mobile-app-designer-specialist/', link: 'Explore project', bg: '#f5f2ec', glow: '#cbd3fa', ink: '#171923', find: 'ios iphone ipad native mobile app designer specialist ai swift swiftui development ux design system accessibility motion review skill claude codex' },
   { img: 'prepper', name: 'Preppers Inventory Tracker', text: 'Offline mobile app for tracking emergency supplies.', tag: 'Android in closed testing', url: 'https://apps.apple.com/us/app/id6840597598', link: 'View on the App Store', bg: '#33421c', glow: '#b5651d', ink: '#ffffff', find: 'mobile app ios iphone android inventory offline tracker stock' },
   { img: 'ai-yt-studio-assistant', name: 'Ai Yt Studio Assistant', text: 'A coordinated AI toolkit that helps YouTube creators research ideas, write scripts, prepare Shorts and captions, and organize upload-ready content.', tag: '24 connected workflows', url: 'projects/ai-yt-studio-assistant/', link: 'Explore project', bg: '#101126', glow: '#c87582', ink: '#f8f4ef', find: 'youtube yt ai studio assistant creator video script thumbnail shorts captions analytics workflow content production skill' },
   { img: 'website-orchestra', name: 'Website Orchestra', text: 'AI toolkit for building client websites with design systems, reusable components and browser checks.', bg: '#251663', glow: '#7655ed', ink: '#ffffff', find: 'website orchestra design system client websites responsive frontend components ai codex toolkit skill browser qa' },
@@ -18,4 +18,5 @@ const PROJECTS = [
   { img: 'nurse', name: 'Travel Nurse Offer Check', text: 'Shows nurses what a travel contract really pays.', url: 'https://sghost2021.github.io/travel-nurse-offer-check/', link: 'Try it', bg: '#0a2540', glow: '#c2416b', ink: '#ffffff', find: 'calculator nurse travel nursing salary pay tax offer compare finance health' },
 ];
 const IDEAS = ['AI tool', 'Mobile app', 'Restaurant', 'Online store', 'Booking'];
+
 
