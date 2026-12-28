@@ -80,13 +80,12 @@ $('#contact-form').onsubmit = async e => {
   const form = e.target, note = $('#sent'), btn = form.querySelector('button'), data = Object.fromEntries(new FormData(form));
   if (data._honey) return; // only bots fill this in
   delete data._honey; if (!data.Phone) delete data.Phone;
-  Object.assign(data, { _subject: `Portfolio message from ${data.Name}`, _template: 'table', _captcha: 'false' });
+  Object.assign(data, { access_key: CONTACT_KEY, subject: `Portfolio message from ${data.Name}`, from_name: 'Portfolio website' });
   btn.disabled = true; btn.textContent = 'Sending…'; note.textContent = '';
   try {
-    if (!CONTACT_TO) throw new Error('CONTACT_TO is not set in projects.js');
-    const r = await fetch(`https://formsubmit.co/ajax/${CONTACT_TO}`, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+    const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
     const j = await r.json();
-    if (!r.ok || String(j.success) !== 'true') throw new Error(j.message);
+    if (!r.ok || String(j.success) !== 'true') throw new Error(j.message || j.body?.message);
     form.reset(); note.textContent = 'Message sent. Thank you, I\'ll reply soon.';
   } catch (err) { console.warn('Contact form', err); note.textContent = 'Your message could not be sent. Please try again in a moment.'; }
   btn.disabled = false; btn.textContent = 'Send message';

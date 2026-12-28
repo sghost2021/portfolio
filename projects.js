@@ -1,5 +1,5 @@
-// Messages from the Contact me box are sent here (through formsubmit.co)
-const CONTACT_TO = 'sgmultimediagroup@gmail.com';
+// Messages from the Contact me box go to the email on this web3forms.com form (this key is safe to be public)
+const CONTACT_KEY = 'de8a4e2c-0254-41d9-a5c0-53edd99f35a5';
 // Edit your projects here. bg, glow and ink are the colours that flood the screen.
 const PROJECTS = [
   { img: 'skill', name: 'Mobile App Designer Specialist', text: 'AI skill that designs and builds native iPhone apps.', bg: '#2f4bff', glow: '#7f9bff', ink: '#ffffff', find: 'ai artificial intelligence agent claude chatgpt codex skill design ios iphone' },
