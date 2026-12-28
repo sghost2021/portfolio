@@ -4,6 +4,7 @@ const CONTACT_KEY = 'de8a4e2c-0254-41d9-a5c0-53edd99f35a5';
 const PROJECTS = [
   { img: 'skill', name: 'Mobile App Designer Specialist', text: 'AI skill that designs and builds native iPhone apps.', bg: '#2f4bff', glow: '#7f9bff', ink: '#ffffff', find: 'ai artificial intelligence agent claude chatgpt codex skill design ios iphone' },
   { img: 'prepper', name: 'Preppers Inventory Tracker', text: 'Offline mobile app for tracking emergency supplies.', tag: 'Android in closed testing', url: 'https://apps.apple.com/us/app/id6840597598', link: 'View on the App Store', bg: '#33421c', glow: '#b5651d', ink: '#ffffff', find: 'mobile app ios iphone android inventory offline tracker stock' },
+  { img: 'ai-yt-studio-assistant', name: 'Ai Yt Studio Assistant', text: 'A coordinated AI toolkit that helps YouTube creators research ideas, write scripts, prepare Shorts and captions, and organize upload-ready content.', tag: '24 connected workflows', url: 'projects/ai-yt-studio-assistant/', link: 'Explore project', bg: '#101126', glow: '#c87582', ink: '#f8f4ef', find: 'youtube yt ai studio assistant creator video script thumbnail shorts captions analytics workflow content production skill' },
   { img: 'website-orchestra', name: 'Website Orchestra', text: 'AI toolkit for building client websites with design systems, reusable components and browser checks.', bg: '#251663', glow: '#7655ed', ink: '#ffffff', find: 'website orchestra design system client websites responsive frontend components ai codex toolkit skill browser qa' },
   { img: 'foodrapid', name: 'FoodRapid', text: 'Food truck ordering and delivery app.', tag: 'Working project', bg: '#ffc53d', glow: '#ff8a3d', ink: '#2a1613', find: 'delivery food truck mobile app restaurant driver' },
   { img: 'ugc', name: 'Kristina Guillen UGC', text: 'Link page for a beauty and lifestyle content creator.', url: 'https://kgugc.netlify.app/', link: 'Visit site', bg: '#f08bab', glow: '#ffc9a8', ink: '#3a1220', find: 'creator influencer link bio personal page portfolio ugc' },
@@ -17,3 +18,4 @@ const PROJECTS = [
   { img: 'nurse', name: 'Travel Nurse Offer Check', text: 'Shows nurses what a travel contract really pays.', url: 'https://sghost2021.github.io/travel-nurse-offer-check/', link: 'Try it', bg: '#0a2540', glow: '#c2416b', ink: '#ffffff', find: 'calculator nurse travel nursing salary pay tax offer compare finance health' },
 ];
 const IDEAS = ['AI tool', 'Mobile app', 'Restaurant', 'Online store', 'Booking'];
+
