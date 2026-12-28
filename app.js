@@ -86,7 +86,8 @@ $('#contact-form').onsubmit = async e => {
     const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
     const j = await r.json();
     if (!r.ok || String(j.success) !== 'true') throw new Error(j.message || j.body?.message);
-    form.reset(); note.textContent = 'Message sent. Thank you, I\'ll reply soon.';
+    form.reset(); form.classList.add('done'); // hides the form until the page is refreshed
+    note.textContent = 'Message sent. Thank you, I\'ll reply soon.'; note.focus();
   } catch (err) { console.warn('Contact form', err); note.textContent = 'Your message could not be sent. Please try again in a moment.'; }
   btn.disabled = false; btn.textContent = 'Send message';
 };

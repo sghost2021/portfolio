@@ -63,6 +63,8 @@ h1{position:absolute;left:0;right:0;top:74px;text-align:center;font-size:12.6vw;
 #contact-form .btn{min-height:52px;padding:0 28px;border:0;border-radius:26px;cursor:pointer}
 #contact-form .btn:disabled{opacity:.7;cursor:wait}
 #sent{margin-top:14px;font-weight:650}#sent:empty{display:none}
+.done>:not(#sent),.panel:has(.done) h2+p{display:none!important}
+.done #sent{margin:0;font-size:clamp(24px,2.6vw,40px);line-height:1.15;font-weight:750;letter-spacing:-.02em;text-wrap:balance;outline:0}
 footer{display:flex;justify-content:space-between;align-items:center;padding:0 max(3vw,16px) 48px;--ink:#fff;--bg:#111210}
 footer p{font-weight:600}
 
