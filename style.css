@@ -19,10 +19,10 @@ h1{position:absolute;left:0;right:0;top:74px;text-align:center;font-size:12.6vw;
 #dock{position:absolute;z-index:3;inset:auto var(--pad) 24px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:28px;align-items:end;pointer-events:none}
 #dock>*{pointer-events:auto}
 #info{order:1}#nav{order:2;display:flex;gap:8px}#find{order:3;justify-self:end;width:min(100%,370px)}
-#info h2{font-size:clamp(26px,2.7vw,42px);line-height:1.02;font-weight:750;letter-spacing:-.025em;text-wrap:balance}
-#info p{margin-top:8px;max-width:36ch}
-#info a{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
-#info.in>*{animation:rise .55s cubic-bezier(.2,.8,.2,1) backwards}#info.in p{animation-delay:.05s}
+#info h2{font-size:clamp(17px,1.65vw,25px);line-height:1.14;font-weight:750;letter-spacing:-.015em;text-wrap:balance}
+#info p{display:none}
+#info a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:650}
+#info.in>*{animation:rise .55s cubic-bezier(.2,.8,.2,1) backwards}
 @keyframes rise{from{transform:translateY(22px);opacity:0}}
 #nav button{width:52px;height:52px;border-radius:26px;border:2px solid;background:none;cursor:pointer;display:grid;place-items:center}
 #nav button:hover{background:var(--ink);color:var(--bg)}
@@ -76,8 +76,8 @@ footer p{font-weight:600}
   #dock{grid-template-columns:minmax(0,1fr) auto;gap:14px 12px;inset-block-end:16px}
   #find{order:3;grid-column:1/-1;width:100%}
   #find label{display:none}.field{margin:0 0 6px}
-  #info p{font-size:16px}#play{display:none!important}#nav button{width:46px;height:46px}
-  #chips{flex-wrap:nowrap;justify-content:space-between;gap:8px}#chips button{font-size:14px;white-space:nowrap}#chips button:nth-child(4){display:none}
+  #play{display:none!important}#nav button{width:46px;height:46px}
+  #chips{display:none}
 }
 @media(max-width:520px){.gh{display:none}header{gap:12px;font-size:15px;white-space:nowrap}header .btn{padding:0 14px}.two{grid-template-columns:minmax(0,1fr)}h1{top:70px;font-size:22.5vw;line-height:.94}h1 span{display:block}}
 @media(max-width:620px){#grid li,#grid .w6{grid-column:span 12}}
@@ -86,6 +86,6 @@ footer p{font-weight:600}
   #stage{min-height:560px}header{top:12px}
   h1{top:56px;font-size:min(12.6vw,16.5svh)}
   #dock{inset-block-end:14px}
-  #chips{flex-wrap:nowrap;gap:12px}#chips button{font-size:14px;white-space:nowrap}
+  #chips{display:none}
   #chips:has(+#say:not(:empty)){display:none}
 }
